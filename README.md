@@ -18,5 +18,5 @@ Or push the folder to GitHub and import the repository at vercel.com/new.
 
 ## If the site address changes
 
-The address `https://yatveek-interior.vercel.app/` is used for search engines and link
+The address `https://yatveek-interiors.vercel.app/` is used for search engines and link
 previews in `index.html`, `robots.txt` and `sitemap.xml`. Replace it in all three.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yatveek-interior.vercel.app/sitemap.xml
+Sitemap: https://yatveek-interiors.vercel.app/sitemap.xml
