@@ -11,5 +11,7 @@ Plain HTML, CSS and JavaScript. No build step.
 Run `npx vercel --prod` in this folder and accept the defaults (framework preset: Other).
 Or push the folder to GitHub and import the repository at vercel.com/new.
 
-After the first deploy, put the full site address in the `og:image` tag in `index.html`
-so shared links show the picture.
+## If the site address changes
+
+The address `https://yatveek-interior.vercel.app/` is used for search engines and link
+previews in `index.html`, `robots.txt` and `sitemap.xml`. Replace it in all three.
