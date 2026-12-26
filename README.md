@@ -8,6 +8,9 @@ Plain HTML, CSS and JavaScript. No build step.
 
 - Inspiration photos: the `slide` blocks in `index.html`, loaded from Unsplash (free licence). Replace them with your own project photos when ready.
 
+After changing `styles.css` or `script.js`, raise the `?v=` number on both links in `index.html`
+so browsers fetch the new files instead of a saved copy.
+
 ## Deploy to Vercel
 
 Run `npx vercel --prod` in this folder and accept the defaults (framework preset: Other).
