@@ -6,6 +6,8 @@ Plain HTML, CSS and JavaScript. No build step.
 - Colours and layout: `styles.css`
 - WhatsApp number for enquiries: top of `script.js` (and the mobile bar link in `index.html`)
 
+- Inspiration photos: the `slide` blocks in `index.html`, loaded from Unsplash (free licence). Replace them with your own project photos when ready.
+
 ## Deploy to Vercel
 
 Run `npx vercel --prod` in this folder and accept the defaults (framework preset: Other).
